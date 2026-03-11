@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ShadowClient/ShadowClient.vcxproj" Id="561eee7d-fb2c-49d3-928e-d7d7dc52843a" />
+</Solution>

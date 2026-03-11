@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="core">
+      <UniqueIdentifier>{45a54e05-0f49-4e53-bd6f-3169deba5b63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies">
+      <UniqueIdentifier>{f4a99045-1ba7-4b86-a521-1b4a1f8c4c7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies\imgui">
+      <UniqueIdentifier>{0f8dd476-83a2-481f-b628-34e6df22f263}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies\minhook">
+      <UniqueIdentifier>{c3a12b45-9f21-4e8c-b712-2d3a9f7c1e84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies\kiero">
+      <UniqueIdentifier>{b8f23d67-1c45-4a89-e234-7f8a2b3c9d15}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Hooks.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="Java.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="jni_mini.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="Minecraft.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="Module.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="ModuleManager.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\imconfig.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\imgui.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\imgui_internal.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\imstb_rectpack.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\imstb_textedit.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\imstb_truetype.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\backends\imgui_impl_opengl3.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\backends\imgui_impl_opengl3_loader.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\imgui\backends\imgui_impl_win32.h">
+      <Filter>Dependencies\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\kiero\kiero.h">
+      <Filter>Dependencies\kiero</Filter>
+    </ClInclude>
+    <ClInclude Include="Dependencies\minhook\include\MinHook.h">
+      <Filter>Dependencies\minhook</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="Hooks.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="Java.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="Logger.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="Minecraft.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="Module.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="ModuleManager.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\imgui\imgui.cpp">
+      <Filter>Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\imgui\imgui_draw.cpp">
+      <Filter>Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\imgui\imgui_tables.cpp">
+      <Filter>Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\imgui\imgui_widgets.cpp">
+      <Filter>Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\imgui\backends\imgui_impl_opengl3.cpp">
+      <Filter>Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>Dependencies\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\minhook\src\buffer.c">
+      <Filter>Dependencies\minhook</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\minhook\src\hook.c">
+      <Filter>Dependencies\minhook</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\minhook\src\trampoline.c">
+      <Filter>Dependencies\minhook</Filter>
+    </ClCompile>
+    <ClCompile Include="Dependencies\minhook\src\hde\hde64.c">
+      <Filter>Dependencies\minhook</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
